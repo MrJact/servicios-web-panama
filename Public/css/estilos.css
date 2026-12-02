@@ -1,4 +1,9 @@
-/* CONFIGURACIÓN GENERAL */
+/* ========================================
+   JACSOLUTION - HOJA DE ESTILOS PRINCIPAL
+   ======================================== */
+
+/* 1. CONFIGURACIÓN GENERAL */
+
 * {
     margin: 0;
     padding: 0;
@@ -7,25 +12,40 @@
 
 html {
     scroll-behavior: smooth;
+    scroll-padding-top: 20px;
 }
 
 body {
-    font-family: Arial, Helvetica, sans-serif;
-    color: #1e293b;
-    background: #ffffff;
-    line-height: 1.6;
+    font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
+    color: #263746;
+    background: #f5f3ee;
+    line-height: 1.7;
+    letter-spacing: 0.1px;
 }
 
 .contenedor {
     width: 90%;
-    max-width: 1100px;
+    max-width: 1150px;
     margin: auto;
 }
 
-/* ENCABEZADO */
+h1,
+h2,
+h3 {
+    letter-spacing: -0.5px;
+}
+
+::selection {
+    background: #244c63;
+    color: #f5f3ee;
+}
+
+/* 2. ENCABEZADO Y NAVEGACIÓN */
+
 .encabezado {
-    background: #0f172a;
-    padding: 18px 5%;
+    background: #101827;
+    padding: 15px 5%;
+    border-bottom: 1px solid rgba(217, 226, 229, 0.15);
 }
 
 .navegacion {
@@ -37,40 +57,45 @@ body {
 }
 
 .logo {
-    color: #ffffff;
-    font-size: 25px;
-    font-weight: bold;
+    display: flex;
+    align-items: center;
     text-decoration: none;
 }
 
-.logo span {
-    color: #38bdf8;
+.logo img {
+    display: block;
+    width: 125px;
+    height: auto;
+    max-height: 55px;
+    object-fit: contain;
 }
 
 .menu {
     display: flex;
-    gap: 25px;
+    gap: 30px;
 }
 
 .menu a {
-    color: #ffffff;
+    color: #f5f3ee;
     text-decoration: none;
     font-size: 14px;
+    padding: 6px 0;
     transition: color 0.3s;
 }
 
 .menu a:hover {
-    color: #38bdf8;
+    color: #80b8cf;
 }
 
-/* PORTADA */
+/* 3. PORTADA PRINCIPAL */
+
 .hero {
-    min-height: 520px;
+    min-height: 540px;
     display: flex;
     align-items: center;
-    padding: 70px 8%;
-    background: linear-gradient(135deg, #0f172a, #1e3a8a);
-    color: #ffffff;
+    padding: 80px 8%;
+    background: linear-gradient(120deg, #101827, #244c63);
+    color: #f5f3ee;
 }
 
 .hero-contenido {
@@ -78,7 +103,7 @@ body {
 }
 
 .etiqueta {
-    color: #38bdf8;
+    color: #80b8cf;
     font-size: 13px;
     font-weight: bold;
     letter-spacing: 2px;
@@ -91,149 +116,285 @@ body {
 }
 
 .hero h1 span {
-    color: #38bdf8;
+    color: #80b8cf;
 }
 
 .hero p {
     max-width: 600px;
-    color: #dbeafe;
+    color: #d9e2e5;
     font-size: 17px;
     margin-bottom: 30px;
 }
 
-/* BOTONES */
+/* 4. BOTONES */
+
 .boton {
     display: inline-block;
-    background: #0284c7;
+    background: #3b82a0;
     color: #ffffff;
-    padding: 13px 25px;
-    border-radius: 7px;
+    padding: 14px 27px;
+    border-radius: 5px;
     text-decoration: none;
     font-weight: bold;
+    box-shadow: 0 5px 15px rgba(16, 24, 39, 0.12);
     transition:
         background 0.3s,
-        transform 0.3s;
+        transform 0.3s,
+        box-shadow 0.3s;
 }
 
 .boton:hover {
-    background: #0369a1;
+    background: #244c63;
     transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(16, 24, 39, 0.2);
 }
 
-/* SERVICIOS */
-.servicios {
+/* 5. SERVICIOS Y VENTAJAS */
+
+.servicios,
+.ventajas {
     padding: 85px 0;
     text-align: center;
 }
 
+.servicios {
+    background: #f5f3ee;
+}
+
+.ventajas {
+    background: #ffffff;
+}
+
 .servicios h2,
+.ventajas h2,
 .nosotros h2,
 .contacto h2 {
-    font-size: 32px;
-    margin-bottom: 12px;
+    font-size: 34px;
+    color: #101827;
+    margin-bottom: 15px;
 }
 
 .subtitulo {
-    color: #64748b;
-    margin-bottom: 40px;
+    color: #647783;
+    margin-bottom: 45px;
 }
 
 .tarjetas {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
+    gap: 28px;
 }
 
 .tarjeta {
-    padding: 30px 22px;
-    border: 1px solid #e2e8f0;
-    border-radius: 12px;
+    padding: 38px 25px;
+    border: 1px solid #d9e2e5;
+    border-radius: 10px;
     background: #ffffff;
+    box-shadow: 0 4px 15px rgba(16, 24, 39, 0.04);
     transition:
         transform 0.3s,
-        box-shadow 0.3s;
+        box-shadow 0.3s,
+        border-color 0.3s;
 }
 
 .tarjeta:hover {
-    transform: translateY(-6px);
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px rgba(16, 24, 39, 0.1);
+    border-color: #80b8cf;
 }
 
 .icono {
-    font-size: 38px;
-    margin-bottom: 15px;
+    font-size: 40px;
+    margin-bottom: 20px;
+    color: #3b82a0;
 }
 
 .tarjeta h3 {
-    margin-bottom: 12px;
-    font-size: 19px;
+    color: #101827;
+    margin-bottom: 13px;
+    font-size: 20px;
 }
 
 .tarjeta p {
-    color: #64748b;
+    color: #647783;
     font-size: 14px;
 }
 
-/* NOSOTROS */
+/* 6. SECCIÓN NOSOTROS */
+
 .nosotros {
-    background: #f1f5f9;
-    padding: 80px 0;
+    background: #e9eef0;
+    padding: 95px 0;
     text-align: center;
+}
+
+.nosotros h2 {
+    color: #101827;
 }
 
 .nosotros p {
     max-width: 700px;
     margin: auto;
-    color: #64748b;
+    color: #526574;
+    font-size: 16px;
 }
 
-/* CONTACTO */
+/* 7. SECCIÓN CONTACTO */
+
 .contacto {
-    background: #0f172a;
-    color: #ffffff;
-    padding: 80px 20px;
+    background: #101827;
+    color: #f5f3ee;
+    padding: 90px 20px;
     text-align: center;
+}
+
+.contacto h2 {
+    color: #f5f3ee;
 }
 
 .contacto p {
-    color: #cbd5e1;
-    margin-bottom: 25px;
+    max-width: 650px;
+    margin: 0 auto 30px;
+    color: #d9e2e5;
 }
 
-/* PIE DE PÁGINA */
+/* 8. PIE DE PÁGINA */
+
 footer {
-    background: #020617;
-    color: #94a3b8;
-    padding: 22px;
+    background: #0b1220;
+    color: #aab8c2;
+    padding: 25px;
     text-align: center;
     font-size: 13px;
+    border-top: 1px solid #263746;
 }
 
-/* DISEÑO PARA CELULARES */
+/* 9. ACCESIBILIDAD */
+
+.menu a:focus-visible,
+.boton:focus-visible {
+    outline: 2px solid #80b8cf;
+    outline-offset: 4px;
+}
+
+/* 10. TABLETAS Y PANTALLAS MEDIANAS */
+
 @media (max-width: 768px) {
     .navegacion {
         flex-direction: column;
-        gap: 15px;
+        gap: 20px;
     }
 
     .menu {
         flex-wrap: wrap;
         justify-content: center;
-        gap: 15px;
+        gap: 10px 15px;
+    }
+
+    .menu a {
+        padding: 5px 8px;
     }
 
     .hero {
         min-height: 450px;
         padding: 60px 7%;
+        text-align: center;
+    }
+
+    .hero-contenido {
+        margin: auto;
+    }
+
+    .hero h1 {
+        font-size: clamp(34px, 9vw, 46px);
+    }
+
+    .hero p {
+        font-size: 15px;
+        margin-left: auto;
+        margin-right: auto;
     }
 
     .tarjetas {
         grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .tarjeta {
+        padding: 28px 22px;
+    }
+
+    .servicios,
+    .ventajas,
+    .nosotros {
+        padding: 65px 0;
+    }
+
+    .contacto {
+        padding: 65px 20px;
     }
 
     .servicios h2,
+    .ventajas h2,
     .nosotros h2,
     .contacto h2 {
         font-size: 27px;
+    }
+
+    .contenedor {
+        width: 92%;
+    }
+}
+
+/* 11. CELULARES */
+
+@media (max-width: 480px) {
+    .encabezado {
+        padding: 15px 4%;
+    }
+
+    .logo img {
+        width: 115px;
+        max-height: 48px;
+    }
+
+    .menu {
+        column-gap: 10px;
+    }
+
+    .menu a {
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 430px;
+        padding: 55px 6%;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .hero .boton,
+    .contacto .boton {
+        width: 100%;
+        max-width: 280px;
+        text-align: center;
+    }
+}
+
+/* 12. RESPETO A MOVIMIENTO REDUCIDO */
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
     }
 }
